@@ -1,0 +1,7 @@
+{
+    "name": "TargetPortalController",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/BhimaJenkins/TargetPortalController",
+    "description": "Controller support for Smoothbrain's TargetPortal: aim at a portal on the map and press the right stick to travel.",
+    "dependencies": ["Smoothbrain-TargetPortal-1.2.7"]
+}

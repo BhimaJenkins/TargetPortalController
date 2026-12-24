@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net48</TargetFramework>
+		<AssemblyName>TargetPortalController</AssemblyName>
+		<RootNamespace>TargetPortalController</RootNamespace>
+		<LangVersion>latest</LangVersion>
+		<Nullable>disable</Nullable>
+		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+		<EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+		<Src>/home/claude/forks/TargetPortalController/src</Src>
+		<M>/home/claude/work/refs/managed</M>
+		<FrameworkPathOverride>/usr/lib/mono/4.8-api</FrameworkPathOverride>
+		<AutomaticallyUseReferenceAssemblyPackages>false</AutomaticallyUseReferenceAssemblyPackages>
+		<NoWarn>CS0618;CS0649;CS0414;CS0169;CS0067</NoWarn>
+	</PropertyGroup>
+	<ItemGroup>
+		<Compile Include="IgnoresAccessChecks.cs" />
+		<Compile Include="$(Src)/**/*.cs" Exclude="$(Src)/obj/**;$(Src)/bin/**;$(Src)/Tools/**" />
+	</ItemGroup>
+	<ItemGroup>
+		<Reference Include="netstandard"><HintPath>$(M)/netstandard.dll</HintPath><Private>False</Private></Reference>
+	</ItemGroup>
+	<ItemGroup>
+		<Reference Include="assembly_valheim"><HintPath>$(M)/pub/assembly_valheim.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="assembly_utils"><HintPath>$(M)/pub/assembly_utils.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="assembly_guiutils"><HintPath>$(M)/pub/assembly_guiutils.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="Splatform"><HintPath>$(M)/Splatform.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="Unity.TextMeshPro"><HintPath>$(M)/Unity.TextMeshPro.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine"><HintPath>$(M)/UnityEngine.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.CoreModule"><HintPath>$(M)/UnityEngine.CoreModule.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.PhysicsModule"><HintPath>$(M)/UnityEngine.PhysicsModule.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.AudioModule"><HintPath>$(M)/UnityEngine.AudioModule.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.UIModule"><HintPath>$(M)/UnityEngine.UIModule.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.TextCoreFontEngineModule"><HintPath>$(M)/UnityEngine.TextCoreFontEngineModule.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.ParticleSystemModule"><HintPath>$(M)/UnityEngine.ParticleSystemModule.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.AnimationModule"><HintPath>$(M)/UnityEngine.AnimationModule.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.TextRenderingModule"><HintPath>$(M)/UnityEngine.TextRenderingModule.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.UI"><HintPath>$(M)/UnityEngine.UI.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.UnityWebRequestModule"><HintPath>$(M)/UnityEngine.UnityWebRequestModule.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.UnityWebRequestAudioModule"><HintPath>$(M)/UnityEngine.UnityWebRequestAudioModule.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.ImageConversionModule"><HintPath>$(M)/UnityEngine.ImageConversionModule.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.InputLegacyModule"><HintPath>$(M)/UnityEngine.InputLegacyModule.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.TerrainModule"><HintPath>$(M)/UnityEngine.TerrainModule.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.AIModule"><HintPath>$(M)/UnityEngine.AIModule.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="UnityEngine.JSONSerializeModule"><HintPath>$(M)/UnityEngine.JSONSerializeModule.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="BepInEx"><HintPath>$(M)/BepInEx.dll</HintPath><Private>False</Private></Reference>
+		<Reference Include="0Harmony"><HintPath>$(M)/0Harmony.dll</HintPath><Private>False</Private></Reference>
+	</ItemGroup>
+</Project>
